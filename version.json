@@ -1,6 +1,6 @@
 {
-  "latest_version_name": "2.0.2",
-  "latest_version_code": 94,
-  "apk_url": "https://github.com/Televyn/release/releases/download/V2.0.2/televyn-2.0.2-update.apk",
-  "release_notes": "Fiche série : trois présentations des épisodes, dont « Rangée + »\nSept vues pour les listes de films et séries\nApparence réorganisée, avec aperçu avant de valider"
+  "latest_version_name": "2.0.3",
+  "latest_version_code": 95,
+  "apk_url": "https://github.com/Televyn/release/releases/download/V2.0.3/televyn-2.0.3-update.apk",
+  "release_notes": "TV en direct : ouverture immédiate sur les chaînes, navigation plus réactive\nVersions 4K, Full HD, HD et SD affichées séparément, bascule automatique conservée\nNouveaux réglages par défaut : tampon 20 s, pause du direct, DNS sécurisé"
 }
