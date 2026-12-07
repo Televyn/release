@@ -1,6 +1,6 @@
 {
-  "latest_version_name": "2.0.3",
-  "latest_version_code": 95,
-  "apk_url": "https://github.com/Televyn/release/releases/download/V2.0.3/televyn-2.0.3-update.apk",
-  "release_notes": "TV en direct : ouverture immédiate sur les chaînes, navigation plus réactive\nVersions 4K, Full HD, HD et SD affichées séparément, bascule automatique conservée\nNouveaux réglages par défaut : tampon 20 s, pause du direct, DNS sécurisé"
+  "latest_version_name": "2.0.4",
+  "latest_version_code": 96,
+  "apk_url": "https://github.com/Televyn/release/releases/download/V2.0.4/televyn-2.0.4-update.apk",
+  "release_notes": "Aperçu vidéo des chaînes activé par défaut dans la TV en direct\nÀ désactiver dans Paramètres, Lecteur si votre accès n'autorise qu'une seule connexion\nTV en direct plus réactive, versions 4K, Full HD, HD et SD affichées séparément"
 }
